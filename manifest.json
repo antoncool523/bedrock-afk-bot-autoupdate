@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-41.js.enc",
+      "enc": "bot.2026-11-23-42.js.enc",
       "name": "bot.js",
-      "sha256": "543f45a14be3dce20615fee6e9956f5a248d7e2f04b3f8d115787c9ebb36da93"
+      "sha256": "ed6aee6d68caa5fa4b0be6353d364462bfebc5ee013988238fbea46b72e6f133"
     },
     {
-      "enc": "index.2026-11-23-41.html.enc",
+      "enc": "index.2026-11-23-42.html.enc",
       "name": "index.html",
-      "sha256": "85916ff621e336945747107fd2d5771662f1083e99f0d7b8943d4d1731454231"
+      "sha256": "eccb6980bab2ac0cbfee8bb7afb0f97b639d9cca5e6078bdb918ca06e23ded15"
     }
   ],
-  "notes": "Anti-AFK Version 3.5",
+  "notes": "Anti-AFK überarbeitet",
   "v": 1,
-  "version": "2026-11-23-41"
+  "version": "2026-11-23-42"
 }
