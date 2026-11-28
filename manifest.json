@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-40.js.enc",
+      "enc": "bot.2026-11-23-41.js.enc",
       "name": "bot.js",
-      "sha256": "b84dbbf395258d1c1963386dc82aa548bdb4918fe29cacd73d269bd669614c4c"
+      "sha256": "543f45a14be3dce20615fee6e9956f5a248d7e2f04b3f8d115787c9ebb36da93"
     },
     {
-      "enc": "index.2026-11-23-40.html.enc",
+      "enc": "index.2026-11-23-41.html.enc",
       "name": "index.html",
-      "sha256": "6ccdafd6fe3d1cb4e785d4bf9b735543081cdd542fd534ebca768797b5452bee"
+      "sha256": "85916ff621e336945747107fd2d5771662f1083e99f0d7b8943d4d1731454231"
     }
   ],
-  "notes": "Anti-AFK: eigene neue Seite",
+  "notes": "Anti-AFK Version 3.5",
   "v": 1,
-  "version": "2026-11-23-40"
+  "version": "2026-11-23-41"
 }
