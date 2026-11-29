@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-46.js.enc",
+      "enc": "bot.2026-11-23-47.js.enc",
       "name": "bot.js",
-      "sha256": "14ca9ff5f05a3e1332cc4de242aa12b63debfd25cf0b1192678ebbb7fad678c4"
+      "sha256": "45cbedd546e46fa1356e3bf22ebd5c96cf604a143e0b8cfb6c4528e86d0b3429"
     },
     {
-      "enc": "index.2026-11-23-46.html.enc",
+      "enc": "index.2026-11-23-47.html.enc",
       "name": "index.html",
-      "sha256": "d84861f6ca398be66edcfd81848d4cc7af47ab4840b36c9614ba552510bdf149"
+      "sha256": "a3fede295c6aae0628736d15453940ec1f3bde642c1b1e4fc24eca3232d86f52"
     }
   ],
-  "notes": "Anti-AFK: eigene Stärken",
+  "notes": "Update-Log für alle sichtbar, Admin-Einträge entfernt",
   "v": 1,
-  "version": "2026-11-23-46"
+  "version": "2026-11-23-47"
 }
