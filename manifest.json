@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-45.js.enc",
+      "enc": "bot.2026-11-23-46.js.enc",
       "name": "bot.js",
-      "sha256": "be5b8d67db2cf0468d6371b92894d098cadc81a3851279f26812167a6a3cd528"
+      "sha256": "14ca9ff5f05a3e1332cc4de242aa12b63debfd25cf0b1192678ebbb7fad678c4"
     },
     {
-      "enc": "index.2026-11-23-45.html.enc",
+      "enc": "index.2026-11-23-46.html.enc",
       "name": "index.html",
-      "sha256": "119e1e17615710754be039a310e4863909590493ff1ab02bb2dcaab986e814a3"
+      "sha256": "d84861f6ca398be66edcfd81848d4cc7af47ab4840b36c9614ba552510bdf149"
     }
   ],
-  "notes": "Konsole bleibt nach Neustart erhalten",
+  "notes": "Anti-AFK: eigene Stärken",
   "v": 1,
-  "version": "2026-11-23-45"
+  "version": "2026-11-23-46"
 }
