@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-48.js.enc",
+      "enc": "bot.2026-11-23-49.js.enc",
       "name": "bot.js",
-      "sha256": "63020ca17d6bcbec3c2217b953224d6b3633c9241eead31a4a1e41d0cb8c79a1"
+      "sha256": "ca82d649d9ca6b70f5f5c68613fc894e7c1a18d383f05fcf871b6a4c823f085f"
     },
     {
-      "enc": "index.2026-11-23-48.html.enc",
+      "enc": "index.2026-11-23-49.html.enc",
       "name": "index.html",
-      "sha256": "d89b74368d97eb34b17830fb6d30a0e048e234176dc8d5e4cfbd59464841037b"
+      "sha256": "9d581023f213b11fe85160d3f5ce66486d75f555a61d1ddc2cf8fb7f59a1eb0a"
     }
   ],
-  "notes": "Konsole nur noch für Admins",
+  "notes": "Konsole wieder offen, im Admin-Panel sperrbar",
   "v": 1,
-  "version": "2026-11-23-48"
+  "version": "2026-11-23-49"
 }
