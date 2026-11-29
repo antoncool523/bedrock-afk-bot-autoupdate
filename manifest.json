@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-49.js.enc",
+      "enc": "bot.2026-11-23-50.js.enc",
       "name": "bot.js",
-      "sha256": "ca82d649d9ca6b70f5f5c68613fc894e7c1a18d383f05fcf871b6a4c823f085f"
+      "sha256": "fcdb94f19e4155af715bf4f4ad2f644f0d3228763b5dbbf7b5c38b4c1486872d"
     },
     {
-      "enc": "index.2026-11-23-49.html.enc",
+      "enc": "index.2026-11-23-50.html.enc",
       "name": "index.html",
       "sha256": "9d581023f213b11fe85160d3f5ce66486d75f555a61d1ddc2cf8fb7f59a1eb0a"
     }
   ],
-  "notes": "Konsole wieder offen, im Admin-Panel sperrbar",
+  "notes": "Updates kommen sofort (Suche alle 15 s)",
   "v": 1,
-  "version": "2026-11-23-49"
+  "version": "2026-11-23-50"
 }
