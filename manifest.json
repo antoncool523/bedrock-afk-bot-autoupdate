@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-43.js.enc",
+      "enc": "bot.2026-11-23-44.js.enc",
       "name": "bot.js",
-      "sha256": "38169a958840ffa33cf550fef35d66e892028149882543a34bf3c89eba88e6dc"
+      "sha256": "e5dfe004c9ac85dbf27aa3dec7785361ccaa65a13fbc396b1c03b026561325b0"
     },
     {
-      "enc": "index.2026-11-23-43.html.enc",
+      "enc": "index.2026-11-23-44.html.enc",
       "name": "index.html",
       "sha256": "444828266b587e26c99a84fd2b0d5b6ad0affebcae9df4dbe1b7c9a26de41dae"
     }
   ],
-  "notes": "Anti-AFK Version 4",
+  "notes": "Fix: unlesbares Server-Paket trennt den Bot nicht mehr",
   "v": 1,
-  "version": "2026-11-23-43"
+  "version": "2026-11-23-44"
 }
