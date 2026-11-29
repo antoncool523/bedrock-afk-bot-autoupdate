@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-23-44.js.enc",
+      "enc": "bot.2026-11-23-45.js.enc",
       "name": "bot.js",
-      "sha256": "e5dfe004c9ac85dbf27aa3dec7785361ccaa65a13fbc396b1c03b026561325b0"
+      "sha256": "be5b8d67db2cf0468d6371b92894d098cadc81a3851279f26812167a6a3cd528"
     },
     {
-      "enc": "index.2026-11-23-44.html.enc",
+      "enc": "index.2026-11-23-45.html.enc",
       "name": "index.html",
-      "sha256": "444828266b587e26c99a84fd2b0d5b6ad0affebcae9df4dbe1b7c9a26de41dae"
+      "sha256": "119e1e17615710754be039a310e4863909590493ff1ab02bb2dcaab986e814a3"
     }
   ],
-  "notes": "Fix: unlesbares Server-Paket trennt den Bot nicht mehr",
+  "notes": "Konsole bleibt nach Neustart erhalten",
   "v": 1,
-  "version": "2026-11-23-44"
+  "version": "2026-11-23-45"
 }
